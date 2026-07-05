@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>로그인 | 관리자 대시보드</title>
+    <meta name="description" content="김영희 포트폴리오 웹사이트 관리자 로그인 페이지입니다.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 공통 헤더 네비게이션 -->
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo">KIM YOUNGHEE<span class="logo-dot"></span></a>
+            <button class="menu-toggle" id="mobile-menu-btn" aria-label="메뉴 열기">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="philosophy.html" class="nav-link">Philosophy</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="skills.html" class="nav-link">Skills</a></li>
+                <li><a href="experience.html" class="nav-link">Experience</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <div class="login-wrapper">
+            <div class="login-card fade-in-section visible">
+                <div class="login-header">
+                    <h2>Admin Login</h2>
+                    <p>대시보드 접속을 위해 관리자 계정 정보를 입력하세요.</p>
+                </div>
+                
+                <form id="login-form" novalidate>
+                    <div class="form-group">
+                        <label for="login-username" class="form-label">아이디 (ID)</label>
+                        <input type="text" id="login-username" class="form-input" placeholder="admin" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="login-password" class="form-label">비밀번호 (Password)</label>
+                        <input type="password" id="login-password" class="form-input" placeholder="••••••••" required>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;">로그인하기</button>
+                    
+                    <div class="submit-alert" id="login-status-alert"></div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- 공통 푸터 -->
+    <footer>
+        <div class="footer-container">
+            <p class="footer-text">&copy; 2026 Kim Younghee. All rights reserved.</p>
+            <ul class="footer-links">
+                <li><a href="admin.html" class="footer-link">관리자 페이지</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
